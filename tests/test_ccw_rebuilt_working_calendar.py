@@ -1,0 +1,22 @@
+def typed(
+    item,
+    *,
+    nonfatal=None,
+    live=None,
+    event=None,
+    competing=None,
+    competitor=None,
+    terminal=None,
+    kind=None,
+    order="not_same_day",
+):
+    item.update(
+        first_confirmed_nonfatal_target_day=nonfatal,
+        confirmed_live_discharge_day=live,
+        event_day=event,
+        competing_day=competing,
+        competing_kind=competitor,
+        terminal_evidence_day=terminal,
+        terminal_evidence_kind=kind,
+        target_death_order=order,
+    )

@@ -1,0 +1,32 @@
+# Local environments and editor files
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+.env
+# Data, generated artifacts and local resources
+data/
+input/
+output/
+results/
+*.csv
+*.tsv
+*.parquet
+*.json
+*.jsonl
+*.xlsx
+*.gz
+*.zip
+*.sqlite*
+*.duckdb*
+*.log
+*.pkl
+*.npz
+*.npy
+*.pdf
+*.png
+*.svg
+*.docx
+*.ttf

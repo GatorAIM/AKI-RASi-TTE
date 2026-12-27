@@ -1,0 +1,5 @@
+# Core analysis and synthetic tests
+duckdb>=1.2,<2
+numpy>=2.0,<3
+scipy>=1.14,<2
+statsmodels>=0.14.4,<0.16
